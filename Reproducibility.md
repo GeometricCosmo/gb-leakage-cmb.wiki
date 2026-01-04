@@ -92,4 +92,4 @@ Swart, A. (2026). *A Gauss–Bonnet Motivated Phenomenological Model for High‑
 DOI: [[10.5281/zenodo.18099543](https://doi.org/10.5281/zenodo.18099543)](https://doi.org/10.5281/zenodo.18099543)
 
 ---
-```
+
