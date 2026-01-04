@@ -55,6 +55,6 @@ This page presents the main outcomes of the joint likelihood analysis using **Pl
 
 - Localized suppression of high‑k primordial power provides a statistically competitive description of current high‑resolution CMB data.  
 - Improvement in fit is modest but consistent across datasets.  
-- The model is reproducible, falsifiable, and ready for testing with next‑generation CMB observations.
+- The model is reproducible, falsifiable, and ready for testing with next generation CMB observations.
 
 ---
