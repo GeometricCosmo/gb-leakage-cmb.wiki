@@ -50,6 +50,20 @@ This page presents the main outcomes of the joint likelihood analysis using **Pl
 - **Interpretation:** While motivated by Gauss–Bonnet gravity, the transfer function remains a **phenomenological parametrization** independent of any specific ultraviolet completion.
 
 ---
+## 📊 Visual Results
+
+### Transfer Function
+![Transfer Function T(k)](https://github.com/GeometricCosmo/gb-leakage-cmb/blob/main/Example_Figure%201_The_Gauss_Bonnet_Transfer%20Function_T(k).png)
+
+*Figure 1: The phenomenological transfer function \(T(k)\). Suppression occurs for \(k > k_c\), while Planck‑constrained scales remain unaffected.*
+
+---
+
+### Residuals Plot
+![Residuals Plot](https://github.com/GeometricCosmo/gb-leakage-cmb/blob/main/Example_Figure_2_residuals_plot.png)
+
+*Figure 2: Residuals of the CMB temperature power spectrum relative to the Planck ΛCDM baseline. The suppression model (black line) follows the downward trend of ACT/SPT data points in the damping tail (\(\ell \gtrsim 2500\)).*
+
 
 ## 📜 Key Takeaways
 
