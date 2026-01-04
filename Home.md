@@ -45,5 +45,4 @@ This wiki documents the **Gauss-Bonnet motivated phenomenological model for high
 
 ## 📜 Citation
 Swart, A. (2026). *A Gauss–Bonnet Motivated Phenomenological Model for High‑CMB Power Suppression*. DOI: 10.5281/zenodo.18099543
-```
 
