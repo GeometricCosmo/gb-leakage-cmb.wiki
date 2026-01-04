@@ -14,48 +14,40 @@ This page presents the main outcomes of the joint likelihood analysis using **Pl
 
 - **kc:** Characteristic suppression scale.  
 - **p:** Sharpness of the cutoff.  
-- **ΔS8:** Reduction in clustering amplitude relative to ΛCDM.
+- **ΔS8:** Change in clustering amplitude relative to ΛCDM.
 
 ---
 
-## 📈 Likelihood Improvement
+## 📈 Likelihood Comparison
 
-- The suppressed model improves the fit relative to ΛCDM by  
+- Relative to ΛCDM, the suppression model yields  
   \(\Delta \chi^2 \approx -10.2\) for two additional parameters.  
-- This corresponds to a **weak‑to‑moderate Bayesian preference**, depending on prior volume.  
-- Improvement is localized to the **damping tail** (\(\ell \gtrsim 2500\)) where ACT and SPT data show deficits relative to Planck ΛCDM.
+- The improvement is concentrated in the **damping tail** (\(\ell \gtrsim 2500\)) where ACT and SPT data show lower power than the Planck baseline.
 
 ---
 
 ## 🔎 Residuals
 
-- **Planck data (large scales):** Model remains consistent with ΛCDM.  
-- **ACT/SPT data (small scales):** Suppression reduces systematic negative residuals in the damping tail.  
-- **Interpretation:** The exponential cutoff captures localized suppression that cannot be mimicked by smooth variations in spectral index, running, or lensing amplitude.
+- **Planck (large scales):** Results remain consistent with ΛCDM.  
+- **ACT/SPT (small scales):** Suppression reduces negative residuals in the damping tail.  
+- The cutoff function provides a localized modification of the spectrum.
 
 ---
 
-## 🧮 Parameter Degeneracies
+## 🧮 Parameter Relations
 
-- **kc and p** show limited degeneracy with the scalar spectral index \(n_s\).  
+- **kc and p** show limited correlation with the scalar spectral index \(n_s\).  
 - Allowing for running of \(n_s\) or varying lensing amplitude \(A_L\) does not remove the preference for suppression.  
-- Foreground nuisance parameters were marginalized; consistency across datasets suggests the effect is not driven by a single experimental artifact.
+- Foreground parameters were marginalized; datasets give consistent outcomes.
 
 ---
 
-## 📌 Implications
-
-- **Clustering amplitude:** The reduction in \(S_8\) partially alleviates the tension between CMB‑inferred and weak‑lensing measurements.  
-- **Future tests:** Upcoming experiments (e.g., **CMB‑S4**) will have sufficient sensitivity to distinguish this suppression from residual systematics.  
-- **Interpretation:** While motivated by Gauss–Bonnet gravity, the transfer function remains a **phenomenological parametrization** independent of any specific ultraviolet completion.
-
----
 ## 📊 Visual Results
 
 ### Transfer Function
 ![Transfer Function T(k)](https://github.com/GeometricCosmo/gb-leakage-cmb/blob/main/Example_Figure%201_The_Gauss_Bonnet_Transfer%20Function_T(k).png)
 
-*Figure 1: The phenomenological transfer function \(T(k)\). Suppression occurs for \(k > k_c\), while Planck‑constrained scales remain unaffected.*
+*Figure 1: Transfer function \(T(k)\). Suppression occurs for \(k > k_c\), while Planck‑constrained scales remain unaffected.*
 
 ---
 
@@ -64,11 +56,10 @@ This page presents the main outcomes of the joint likelihood analysis using **Pl
 
 *Figure 2: Residuals of the CMB temperature power spectrum relative to the Planck ΛCDM baseline. The suppression model (black line) follows the downward trend of ACT/SPT data points in the damping tail (\(\ell \gtrsim 2500\)).*
 
-
-## 📜 Key Takeaways
-
-- Localized suppression of high‑k primordial power provides a statistically competitive description of current high‑resolution CMB data.  
-- Improvement in fit is modest but consistent across datasets.  
-- The model is reproducible, falsifiable, and ready for testing with next generation CMB observations.
-
 ---
+
+## 📜 Summary
+
+- The suppression model provides a modest improvement in fit across datasets.  
+- Results are consistent and reproducible with the included pipeline.  
+- Figures illustrate the transfer function and residuals relative to ΛCDM.
