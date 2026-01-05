@@ -7,7 +7,7 @@ This wiki documents the **Gauss-Bonnet motivated phenomenological model for high
 
 ## 📖 Overview
 - **Goal:** Provide a minimal, testable parametrization of high‑k suppression in the primordial power spectrum.
-- **Motivation:** Inspired by ultraviolet modifications to graviton propagation in higher‑dimensional gravity (Gauss–Bonnet corrections).
+- **Motivation:** Inspired by ultraviolet modifications to graviton propagation in higher dimensional gravity (Gauss-Bonnet corrections).
 - **Implementation:** Transfer function integrated into CLASS/CAMB, parameter estimation with MontePython.
 
 ---
@@ -44,5 +44,5 @@ This wiki documents the **Gauss-Bonnet motivated phenomenological model for high
 ---
 
 ## 📜 Citation
-Swart, A. (2026). *A Gauss–Bonnet Motivated Phenomenological Model for High‑CMB Power Suppression*. DOI: 10.5281/zenodo.18099543
+Swart, A. (2026). *A Gauss-Bonnet Motivated Phenomenological Model for High CMB Power Suppression*. DOI: 10.5281/zenodo.18099543
 
